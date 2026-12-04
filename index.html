@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NeuroMuse | ELARA Intelligence Platform</title>
+<title>NeuroMuse Technologies | AI Agent Development &amp; Training</title>
+<meta name="description" content="NeuroMuse Technologies builds, trains, and evaluates AI agents for business workflows using ELARA.">
 
 <style>
 :root {
@@ -349,12 +350,16 @@ body.season-halloween .season-badge{display:inline}
   
 <section class="hero">
   <div class="hero-copy">
-    <div class="eyebrow" id="heroEyebrow">ELARA INTELLIGENCE PLATFORM</div>
-    <h1 id="heroTitle">AI that understands the world around you.</h1>
-    <p id="heroText">
-      NeuroMuse Technologies develops ELARA, an adaptive intelligence platform that connects vision,
-      memory, knowledge, and AI agents to help people and organizations understand, respond, and
-      make better decisions in real time.
+    <div class="eyebrow">AI AGENT DEVELOPMENT &amp; TRAINING</div>
+    <h1>NeuroMuse Technologies</h1>
+    <p>
+      We build, train, and evaluate AI agents for the way your team works.
+      With ELARA, we use real workflow examples to teach agents what to capture,
+      when to ask for missing information, and when to stop for human approval.
+    </p>
+    <p>
+      In our Bid Commander prototype, ELARA captures room measurements, flags
+      missing scope details, and waits for approval before exporting a bid draft.
     </p>
 
     <div class="buttons">
@@ -776,22 +781,13 @@ function applySeason() {
   document.body.classList.toggle("season-halloween", halloween);
 
   const panel = document.getElementById("seasonPanel");
-  const eyebrow = document.getElementById("heroEyebrow");
-  const title = document.getElementById("heroTitle");
-  const text = document.getElementById("heroText");
   const switcher = document.getElementById("seasonSwitch");
 
   if (halloween) {
     panel.innerHTML = "<strong>🎃 OCTOBER SEASON:</strong> A seasonal NeuroMuse experience — while ELARA, our privacy-first intelligence platform, stays at the center.";
-    eyebrow.textContent = "ELARA INTELLIGENCE PLATFORM · OCTOBER";
-    title.textContent = "Real-world AI. Spooky-good solutions.";
-    text.textContent = "NeuroMuse Technologies develops ELARA, an adaptive intelligence platform connecting vision, memory, knowledge, and AI agents to help people and organizations understand, respond, and make better decisions—with a seasonal October experience.";
     switcher.innerHTML = "🎃 SEASON <span class='season-badge'>HALLOWEEN</span>";
   } else {
     panel.innerHTML = "<strong>🌺 ELARA NOW:</strong> Real-world AI for people, work, and everyday life.";
-    eyebrow.textContent = "ELARA INTELLIGENCE PLATFORM";
-    title.textContent = "AI that understands the world around you.";
-    text.textContent = "NeuroMuse Technologies develops ELARA, an adaptive intelligence platform that connects vision, memory, knowledge, and AI agents to help people and organizations understand, respond, and make better decisions in real time.";
     switcher.innerHTML = "🌺 SEASON <span class='season-badge'>CURRENT</span>";
   }
 }
