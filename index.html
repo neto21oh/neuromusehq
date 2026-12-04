@@ -363,8 +363,8 @@ body.season-halloween .season-badge{display:inline}
     </p>
 
     <div class="buttons">
-      <a class="btn primary" href="#contact">REQUEST DEMO</a>
-<a class="btn" href="mailto:jesse@neuromusehq.com?subject=ELARA Founder Assessment Request&body=Hello NeuroMuse,%0D%0A%0D%0AI would like to request an ELARA Business Assessment.%0D%0A%0D%0ABusiness Name:%0D%0AIndustry / Business Type:%0D%0ALocation:%0D%0A%0D%0AAre you:%0D%0A[ ] Veteran%0D%0A[ ] Military Family%0D%0A[ ] Small Business%0D%0A[ ] Startup%0D%0A[ ] Nonprofit%0D%0A%0D%0ACurrent challenge:%0D%0A(customers, funding, marketing, growth, operations, contracts, permits, inventory, etc.)%0D%0A%0D%0AWhat would you like ELARA to help improve?%0D%0A%0D%0AThank you.">START BUSINESS ASSESSMENT</a>      <a class="btn" href="#platform">EXPLORE PLATFORM</a>
+      <a class="btn primary" href="#assessment">START A WORKFLOW ASSESSMENT</a>
+      <a class="btn" href="#contact">REQUEST A DEMO</a>
     </div>
   </div>
 </section>
@@ -601,7 +601,7 @@ body.season-halloween .season-badge{display:inline}
   <br><br>
 
   <div class="card">
-    <h3>Start an ELARA Business Assessment</h3>
+    <h3 id="assessment" style="scroll-margin-top:120px">Start an AI Workflow Assessment</h3>
     <input id="bizName" placeholder="Business name">
     <input id="bizIndustry" placeholder="Industry / business type">
     <textarea id="bizGoal" placeholder="Main goal or challenge"></textarea>
@@ -672,73 +672,43 @@ body.season-halloween .season-badge{display:inline}
 </section>
 
 <section id="pricing">
-  <div class="eyebrow">WORK WITH ELARA</div>
-
-  <h2>AI support for every stage of your mission.</h2>
-
+  <h2>AI agent services and pricing</h2>
   <div class="cards">
-
     <div class="card">
-      <h3>Launch Assessment</h3>
-      <h2>$99</h2>
-      <p>
-        For entrepreneurs, creators, service providers, and small
-        businesses ready to improve pricing, discover opportunities, and build an action plan.
-      </p>
-      <p>
-        Includes business review, estimate support, funding pathway scan,
-        and personalized ELARA report.
-      </p>
+      <h3>AI Workflow Assessment</h3>
+      <p><strong>$99 one-time</strong></p>
+      <p>We review one workflow and deliver a written recommendation that covers what to automate, what information the agent needs, and where your team should approve the result.</p>
+      <a class="btn" href="#assessment">START A WORKFLOW ASSESSMENT</a>
     </div>
-
     <div class="card">
-      <h3>ELARA Business Assistant</h3>
-      <h2>$49/month</h2>
-      <p>
-        Ongoing support with estimates, customer messages, documents, workflows, 
-        growth planning, and AI-powered business assistance.
-      </p>
+      <h3>Guided Agent Pilot</h3>
+      <p><strong>Starting at $499</strong></p>
+      <p>We configure and test one defined workflow, then walk your team through how to use it and review the output.</p>
+      <a class="btn" href="mailto:clients@neuromusehq.com?subject=Guided%20Agent%20Pilot">DISCUSS A PILOT</a>
     </div>
-
     <div class="card">
-      <h3>Innovation Partner</h3>
-      <h2>Starting at $499</h2>
-      <p>
-        Advanced ELARA systems for organizations, research teams,
-        education, and specialized deployments.
-      </p>
+      <h3>Custom Agent Implementation</h3>
+      <p><strong>By quote</strong></p>
+      <p>We scope integrations, additional workflows, and ongoing support around how your team works.</p>
+      <a class="btn" href="mailto:clients@neuromusehq.com?subject=Custom%20Agent%20Implementation">REQUEST A QUOTE</a>
     </div>
-
+  </div>
+  <div class="card" style="margin-top:24px">
+    <h3>What a pilot can look like</h3>
+    <p>In the ELARA Bid Commander prototype, a flooring team records room measurements, sees the calculated area, and checks open questions like whether to remove the old flooring. A person reviews and approves the draft before it can be downloaded.</p>
+    <a class="btn" href="#contact">REQUEST A DEMO</a>
   </div>
 </section>
 
 <section id="contact">
-
-  <div class="eyebrow">CONNECT WITH NEUROMUSE</div>
-
-  <h2>Explore what ELARA can help you build, improve, or understand.</h2>
-
+  <h2>Tell us about a workflow you want to improve</h2>
   <p style="color:var(--muted);max-width:760px;line-height:1.7;">
-    NeuroMuse Technologies is working with businesses, researchers,
-    educators, organizations, and innovators exploring the next generation
-    of adaptive AI assistance.
-    <br><br>
-    Request a business assessment, explore collaboration opportunities,
-    or schedule a demonstration of the ELARA intelligence platform.
+    Start with a workflow assessment or request a demo to see how ELARA handles a task and where your team stays in control.
   </p>
-
-
   <div class="buttons">
-
-    <a class="btn primary"
-       href="mailto:info@neuromusehq.com?subject=ELARA Demo Request">
-       REQUEST DEMO
-    </a>
-
-
-<a class="btn" href="mailto:clients@neuromusehq.com?subject=ELARA%20Business%20Assessment%20Request">START BUSINESS ASSESSMENT</a>
+    <a class="btn primary" href="#assessment">START A WORKFLOW ASSESSMENT</a>
+    <a class="btn" href="mailto:info@neuromusehq.com?subject=ELARA%20Demo%20Request">REQUEST A DEMO</a>
   </div>
-
 </section>
 
 <footer>
@@ -757,7 +727,7 @@ function sendAssessment() {
     return;
   }
 
-  const subject = "ELARA Business Assessment Request";
+  const subject = "AI Workflow Assessment Request";
   const body =
     "Business: " + business + "%0D%0A" +
     "Industry: " + industry + "%0D%0A" +
